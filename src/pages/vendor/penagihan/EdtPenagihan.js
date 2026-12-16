@@ -44,6 +44,7 @@ const optionsDeliveryArea = [
   { value: "makassar", label: "Makassar" },
   { value: "batam", label: "Batam" },
   { value: "medan", label: "Medan" },
+  { value: "surabaya", label: "Surabaya" },
 ];
 const options = [
   { value: 0, label: "Tidak", key: 0 },
